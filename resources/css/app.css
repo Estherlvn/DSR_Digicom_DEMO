@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind variants;
+
+/* Mode démo : apparence des formulaires désactivés (<fieldset disabled>) */
+@layer base {
+    fieldset:disabled :is(input, select, textarea) {
+        /* couleurs en dur : le preset Filament redéfinit les gris de Tailwind via des variables */
+        cursor: not-allowed;
+        background-color: #f3f4f6;
+        color: #6b7280;
+    }
+
+    fieldset:disabled :is(button, input[type="submit"], input[type="file"]) {
+        @apply cursor-not-allowed opacity-50;
+    }
+}
