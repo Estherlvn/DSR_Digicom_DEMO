@@ -110,13 +110,6 @@
             </div>
         </form>
         @endunless
-{{-- 
-    <p class="mt-8 mb-5 text-sm text-center text-gray-600">
-        Pas encore de compte ?
-        <a href="{{ route('register') }}" class="text-blue-600 hover:underline">
-            Créer un compte
-        </a>
-    </p> --}}
     
     </div>
 </div>

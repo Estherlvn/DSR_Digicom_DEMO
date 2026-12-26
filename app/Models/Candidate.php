@@ -21,12 +21,8 @@ class Candidate extends Model
         'TJM',
     ];
 
-
-
     public function proposals()
     {
-        return $this->belongsToMany(Proposal::class);
+        return $this->hasMany(Proposal::class);
     }
-
-
 }
