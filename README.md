@@ -2,7 +2,7 @@
 
 Application web Laravel qui permet aux commerciaux d'une ESN de **proposer des profils de consultants à leurs clients**, et aux clients d'**y répondre en ligne** : accepter un profil en fixant un rendez-vous avec le commercial, ou le refuser en indiquant la raison.
 
-> 🎯 **Démo en ligne :** _lien à venir_
+> 🎯 **Démo en ligne :**  https://dsr-platform-demo.alwaysdata.net/
 > Connexion en un clic, sans identifiant : « Je suis commercial » ou « Je suis client ».
 
 ---
